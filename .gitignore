@@ -1,0 +1,19 @@
+# local, never committed
+scratch/
+.claude/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+
+# data
+*.bin
+*.npy
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.mp4
+*.avi
